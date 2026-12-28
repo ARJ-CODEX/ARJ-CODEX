@@ -1,5 +1,9 @@
 # A.R.J
 
+**Forged in RED. Built to perform.**
+
+Free, private software for Linux, Android & Windows.
+
 I build software under two brands: 🔴 **ARJO** and **FORGE**.
 
 Across both brands, the catalogue contains **51 apps** for **Android, Linux, and Windows**. The apps are available free, with deep feature sets built for real, everyday use — not stripped-down demos.
